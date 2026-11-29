@@ -539,6 +539,18 @@
 		"tags":7,
 		"vox":"/resource/vox/chara/man_orc.vox"
 	},
+	"CV048":{
+		"animap":[],
+		"colshp":6,
+		"colsize":[0.4,0.8,0.4],
+		"item_L":null,
+		"item_R":null,
+		"mot":"/resource/mot/leg2_old/old_2.mot",
+		"name":{"ja":"ji_shadow"},
+		"pal":[49,19407900,50,20394794,51,21644604,163,924323942,164,925245094],
+		"tags":3,
+		"vox":"/resource/vox/chara/ji_shadow.vox"
+	},
 	"CV052":{
 		"animap":[],
 		"colshp":6,
