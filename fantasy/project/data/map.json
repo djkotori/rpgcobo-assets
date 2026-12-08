@@ -813,6 +813,7 @@
 		"camwork":{"fovy":32,"hpb":[0,36,0],"viewport":15.0,"yoffs":0.4},
 		"canenter_hole":false,
 		"canenter_water":false,
+		"ctrmode":1,
 		"encntrate":0.0,
 		"encount":[
 			{
@@ -1037,12 +1038,30 @@
 		"reverbid":"plain",
 		"rsetid":"pbr_df",
 		"showmap":{"bigmap":false,"explor":false,"minimap":false},
+		"silhouette":16777113,
 		"size":[256,64,128],
 		"vs":63,
 		"weather":{"type":null}
 	},
 	"M800":{
-		"bg":{"type":"skybox"},
+		"bg":{
+			"azimuth":40.0,
+			"blur":0,
+			"cloudDensity":1.04,
+			"cloudDetail":1.0,
+			"cloudHeight":1000.0,
+			"cloudScale":4.03,
+			"coverage":0.05,
+			"ground":false,
+			"groundColor":186058751,
+			"haze":1.34,
+			"rot":0,
+			"seed":12288,
+			"skyTone":-0.63,
+			"time":10.0,
+			"type":"physical",
+			"useibl":false
+		},
 		"bgmid":null,
 		"camwork":{"fovy":32,"hpb":[0,36,0],"viewport":15.0,"yoffs":0.4},
 		"canenter_hole":false,
@@ -1119,7 +1138,7 @@
 			"#2000001#":{
 				"col":1,
 				"flags":1,
-				"fovy":35,
+				"fovy":28,
 				"hpb":[0,24,0],
 				"name":"*maincam",
 				"pos":[64,1,64,2],
@@ -1252,7 +1271,7 @@
 			"#2000001#":{
 				"col":1,
 				"flags":1,
-				"fovy":35,
+				"fovy":28,
 				"hpb":[0,24,0],
 				"name":"*maincam",
 				"pos":[64,1,64,2],
@@ -1402,7 +1421,7 @@
 			"#2000001#":{
 				"col":1,
 				"flags":1,
-				"fovy":35,
+				"fovy":28,
 				"hpb":[0,24,0],
 				"name":"*maincam",
 				"pos":[64,1,64,2],
@@ -1546,7 +1565,7 @@
 				"col":0,
 				"flags":1,
 				"flicker":0,
-				"lcol":-13210,
+				"lcol":-13252,
 				"lhpb":[0,60],
 				"lr":12.0,
 				"lspot":[140,6],
@@ -1580,7 +1599,7 @@
 			"#2000001#":{
 				"col":1,
 				"flags":1,
-				"fovy":35,
+				"fovy":28,
 				"hpb":[0,24,0],
 				"name":"*maincam",
 				"pos":[64,1,64,2],
@@ -1709,7 +1728,7 @@
 				"col":0,
 				"flags":1,
 				"flicker":0,
-				"lcol":-13210,
+				"lcol":-13252,
 				"lhpb":[0,60],
 				"lr":12.0,
 				"lspot":[140,6],
@@ -1728,7 +1747,7 @@
 			"#2000001#":{
 				"col":1,
 				"flags":1,
-				"fovy":35,
+				"fovy":28,
 				"hpb":[0,24,0],
 				"name":"*maincam",
 				"pos":[64,1,64,2],
@@ -1861,7 +1880,7 @@
 			"#2000001#":{
 				"col":1,
 				"flags":1,
-				"fovy":35,
+				"fovy":28,
 				"hpb":[0,24,0],
 				"name":"*maincam",
 				"pos":[64,1,64,2],
@@ -2106,7 +2125,7 @@
 			"#2000001#":{
 				"col":1,
 				"flags":1,
-				"fovy":35,
+				"fovy":28,
 				"hpb":[0,24,0],
 				"name":"*maincam",
 				"pos":[64,1,64,2],
