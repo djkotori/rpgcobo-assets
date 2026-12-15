@@ -255,14 +255,14 @@
 					"color":2013252351,
 					"head":27,
 					"pitch":40,
-					"power":200,
+					"power":220,
 					"shadow":{"shadowdens":0.45,"shadowfar":100.0,"shadowray":100.0,"shadowreso":1024,"shadowsoft":0.35,"shadowtype":2},
 					"type":1
 				}
 			],
-			"exposure":{"autoexposure":false,"ev100":7.35,"evrange":[-4.0,14.0]},
-			"fog":{"color":425469096,"density":0.06,"type":3,"yfalloff":0.1,"yplane":0.0,"zoffs":15.0},
-			"ibl":{"iblcolor":-1,"ibldiff":400,"ibldir":180,"iblspec":400,"ibltex":"/resource/ibltex/meadow_2k_ibl.ktx"},
+			"exposure":{"autoexposure":false,"ev100":7.2,"evrange":[-4.0,14.0]},
+			"fog":{"color":425469100,"density":0.03,"type":3,"yfalloff":0.1,"yplane":0.0,"zoffs":15.0},
+			"ibl":{"iblcolor":-1,"ibldiff":400,"ibldir":180,"iblspec":440,"ibltex":"/resource/ibltex/meadow_2k_ibl.ktx"},
 			"id":"pbr_df-3-3",
 			"lock":true,
 			"name":{"en":"Forest","ja":"森"},
@@ -552,6 +552,7 @@
 			"mparams":[1.0,0.0,1.0,1.0],
 			"mtype":0,
 			"name":{"en":"Mat Plastic","ja":"マットプラスチック"},
+			"preview":"#3366ff",
 			"ptn":["block9",0.2],
 			"rough":0.75
 		},
@@ -560,6 +561,7 @@
 			"mparams":[1.0,0.0,1.0,1.0],
 			"mtype":0,
 			"name":{"en":"Glossy Plastic","ja":"グロスプラスチック"},
+			"preview":"#3366ff",
 			"ptn":null,
 			"rough":0.4
 		},
@@ -576,14 +578,16 @@
 			"mparams":[1.0,0.0,1.0,1.0],
 			"mtype":0,
 			"name":{"en":"Rough Metal","ja":"ラフメタル"},
-			"ptn":["block3",0.6],
-			"rough":0.72
+			"preview":"#A8A8B7",
+			"ptn":["block3",0.7],
+			"rough":0.65
 		},
 		"#6#":{
 			"metal":1.0,
 			"mparams":[1.0,0.0,1.0,1.0],
 			"mtype":0,
 			"name":{"en":"Mat Metal","ja":"マットメタル"},
+			"preview":"#A8A8B7",
 			"ptn":["block10",0.05],
 			"rough":0.69
 		},
@@ -592,6 +596,7 @@
 			"mparams":[1.0,0.0,1.0,1.0],
 			"mtype":0,
 			"name":{"en":"Glossy Metal","ja":"グロスメタル"},
+			"preview":"#A8A8B7",
 			"ptn":null,
 			"rough":0.24
 		},
@@ -600,6 +605,7 @@
 			"mparams":[1.0,0.0,1.0,1.0],
 			"mtype":0,
 			"name":{"en":"Plating","ja":"メッキ"},
+			"preview":"#A8A8B7",
 			"ptn":null,
 			"rough":0.08
 		},
@@ -608,6 +614,7 @@
 			"mparams":[1.0,0.0,1.0,1.0],
 			"mtype":0,
 			"name":{"en":"Plating","ja":"ステンレス"},
+			"preview":"#A8A8B7",
 			"ptn":["metal0",0.4],
 			"rough":0.6
 		},
@@ -616,6 +623,7 @@
 			"mparams":[0.94,0.0,1.0,1.0],
 			"mtype":0,
 			"name":{"en":"Rust","ja":"サビ"},
+			"preview":"#A8A8B7",
 			"ptn":["block10",0.9],
 			"rough":0.93
 		},
@@ -625,7 +633,7 @@
 			"mtype":0,
 			"name":{"en":"Stone","ja":"石"},
 			"ptn":["block4",0.9],
-			"rough":0.85
+			"rough":0.83
 		},
 		"#12#":{
 			"metal":0.0,
@@ -636,12 +644,13 @@
 			"rough":0.7
 		},
 		"#13#":{
-			"metal":0.2,
+			"metal":0.24,
 			"mparams":[1.0,0.0,1.0,1.0],
 			"mtype":0,
 			"name":{"en":"Brick","ja":"レンガ"},
+			"preview":"#D96D00",
 			"ptn":["block3",0.55],
-			"rough":0.88
+			"rough":0.8
 		},
 		"#14#":{
 			"metal":0.0,
@@ -664,22 +673,25 @@
 			"mparams":[1.0,0.0,1.0,1.0],
 			"mtype":0,
 			"name":{"en":"Wood1","ja":"木材1"},
+			"preview":"#8C6B4C",
 			"ptn":["wood0",0.6],
-			"rough":0.83
+			"rough":0.77
 		},
 		"#17#":{
 			"metal":0.0,
 			"mparams":[1.0,0.0,1.0,1.0],
 			"mtype":0,
 			"name":{"en":"Wood2","ja":"木材2"},
+			"preview":"#8C6B4C",
 			"ptn":["wood1",0.8],
-			"rough":0.86
+			"rough":0.84
 		},
 		"#18#":{
 			"metal":0.1,
 			"mparams":[1.0,0.0,1.0,1.0],
 			"mtype":0,
 			"name":{"en":"FloorBoard","ja":"床板"},
+			"preview":"#8C6B4C",
 			"ptn":["block6",0.5],
 			"rough":0.75
 		},
@@ -688,6 +700,7 @@
 			"mparams":[1.0,0.0,1.0,1.0],
 			"mtype":0,
 			"name":{"en":"Tiling","ja":"タイル"},
+			"preview":"#E3C670",
 			"ptn":["block6",0.7],
 			"rough":0.64
 		},
@@ -696,6 +709,7 @@
 			"mparams":[0.94,0.0,1.0,1.0],
 			"mtype":0,
 			"name":{"en":"Rough Floor","ja":"荒床"},
+			"preview":"#757569",
 			"ptn":["block10",0.2],
 			"rough":0.94
 		},
@@ -704,46 +718,52 @@
 			"mparams":[0.92,0.0,1.0,1.0],
 			"mtype":0,
 			"name":{"en":"Dirt1","ja":"土1"},
+			"preview":"#8A4E34",
 			"ptn":["block6",0.7],
-			"rough":0.87
+			"rough":0.84
 		},
 		"#22#":{
 			"metal":0.0,
 			"mparams":[0.92,0.0,1.0,1.0],
 			"mtype":0,
 			"name":{"en":"Dirt2","ja":"土2"},
+			"preview":"#8A4E34",
 			"ptn":["block8",0.5],
-			"rough":0.81
+			"rough":0.8
 		},
 		"#23#":{
 			"metal":0.0,
 			"mparams":[0.92,0.0,1.0,1.0],
 			"mtype":0,
 			"name":{"en":"Dirt3","ja":"土3"},
+			"preview":"#8A4E34",
 			"ptn":["block4",0.9],
-			"rough":0.85
+			"rough":0.83
 		},
 		"#24#":{
 			"metal":0.0,
 			"mparams":[0.92,0.0,1.0,1.0],
 			"mtype":0,
 			"name":{"en":"Wasteland","ja":"荒地"},
+			"preview":"#8A4E34",
 			"ptn":["block1",0.4],
 			"rough":0.91
 		},
 		"#25#":{
 			"metal":0.16,
-			"mparams":[0.92,0.0,1.0,1.0],
-			"mtype":0,
-			"name":{"en":"Sand","ja":"砂"},
-			"ptn":["sandfloor",0.69],
-			"rough":0.87
-		},
-		"#31#":{
-			"metal":0.25,
 			"mparams":[1.0,0.0,1.0,1.0],
 			"mtype":0,
+			"name":{"en":"Sand","ja":"砂"},
+			"preview":"#D7A979",
+			"ptn":["sandfloor",0.69],
+			"rough":0.76
+		},
+		"#31#":{
+			"metal":0.22,
+			"mparams":[1.0,0.0,1.0,0.4],
+			"mtype":0,
 			"name":{"en":"Grass1","ja":"草原1"},
+			"preview":"#709E19",
 			"ptn":["grassfloor1",0.3],
 			"rough":0.78
 		},
@@ -752,30 +772,50 @@
 			"mparams":[1.0,0.0,1.0,1.0],
 			"mtype":0,
 			"name":{"en":"Moss","ja":"コケ"},
+			"preview":"#709E19",
 			"ptn":["block1",0.4],
-			"rough":0.83
+			"rough":0.77
 		},
 		"#37#":{
 			"metal":0.22,
-			"mparams":[1.0,0.005,1.0,1.0],
-			"mtype":0,
+			"mparams":[1.0,1.0,1.0,0.9],
+			"mtype":2,
 			"name":{"en":"Snow1","ja":"雪原1"},
+			"preview":"#ddddee",
 			"ptn":["block10",0.5],
 			"rough":0.58
 		},
+		"#39#":{
+			"metal":0.0,
+			"mparams":[1.0,1.0,1.0,0.5],
+			"mtype":2,
+			"name":{"en":"Hair","ja":"ヘアー"},
+			"preview":"#EFA044",
+			"rough":0.85
+		},
+		"#40#":{
+			"metal":0.05,
+			"mparams":[1.0,1.0,1.0,0.7],
+			"mtype":2,
+			"name":{"en":"Skin","ja":"スキン"},
+			"preview":"#FFE0BD",
+			"rough":0.98
+		},
 		"#41#":{
 			"metal":0.2,
-			"mparams":[1.0,0.01,1.0,1.0],
-			"mtype":0,
+			"mparams":[1.0,1.0,1.0,0.8],
+			"mtype":2,
 			"name":{"en":"Tree grass","ja":"樹草"},
+			"preview":"#6BC03D",
 			"ptn":["block10",0.2],
-			"rough":0.97
+			"rough":0.7
 		},
 		"#42#":{
 			"metal":0.0,
-			"mparams":[0.96,0.0,1.0,1.0],
+			"mparams":[1.0,0.0,1.0,1.0],
 			"mtype":0,
 			"name":{"en":"Tree Wood","ja":"樹木"},
+			"preview":"#8C6B4C",
 			"ptn":["block2",1.0],
 			"rough":0.93
 		},
@@ -784,6 +824,7 @@
 			"mparams":[1.0,0.0,1.0,1.0],
 			"mtype":0,
 			"name":{"en":"Cotton","ja":"綿"},
+			"preview":"#F0E6D2",
 			"ptn":["block0",0.1],
 			"rough":0.88
 		},
@@ -792,14 +833,16 @@
 			"mparams":[1.0,0.0,1.0,1.0],
 			"mtype":0,
 			"name":{"en":"Silk","ja":"シルク"},
+			"preview":"#e6f0D2",
 			"ptn":null,
 			"rough":0.63
 		},
 		"#47#":{
 			"metal":0.1,
-			"mparams":[1.0,0.0,1.0,1.0],
-			"mtype":0,
+			"mparams":[1.0,1.0,1.0,0.5],
+			"mtype":2,
 			"name":{"en":"Wool","ja":"ウール"},
+			"preview":"#F0E6D2",
 			"ptn":["block0",0.23],
 			"rough":0.93
 		},
@@ -807,6 +850,7 @@
 			"metal":0.01,
 			"mparams":[1.0,0.0,1.0,1.0],
 			"mtype":0,
+			"preview":"#D9C27A",
 			"name":{"en":"Straw","ja":"干し草"},
 			"ptn":["block3",0.6],
 			"rough":1.0
@@ -815,6 +859,7 @@
 			"metal":0.0,
 			"mparams":[1.0,0.0,0.0,0.8],
 			"mtype":2,
+			"preview":"#FBD045",
 			"name":{"en":"Vinyl","ja":"ビニール"},
 			"ptn":null,
 			"rough":0.85
@@ -823,14 +868,16 @@
 			"metal":0.7,
 			"mparams":[1.0,0.0,1.0,1.0],
 			"mtype":0,
+			"preview":"#A2FFFB",
 			"name":{"en":"Window","ja":"窓ガラス"},
 			"ptn":null,
-			"rough":0.12
+			"rough":0.18
 		},
 		"#51#":{
 			"metal":0.7,
 			"mparams":[1.0,0.06,1.0,1.0],
 			"mtype":0,
+			"preview":"#A2FFFB",
 			"name":{"en":"Stained Glass","ja":"ステンドグラス"},
 			"ptn":null,
 			"rough":0.77
@@ -839,6 +886,7 @@
 			"metal":0.5,
 			"mparams":[0.9,0.1,1.0,1.0],
 			"mtype":0,
+			"preview":"#FFFF66",
 			"name":{"en":"Luminous","ja":"蓄光材"},
 			"ptn":null,
 			"rough":0.9
@@ -847,6 +895,7 @@
 			"metal":0.5,
 			"mparams":[0.7,0.3,1.0,1.0],
 			"mtype":0,
+			"preview":"#FF3300",
 			"name":{"en":"LED","ja":"LED"},
 			"ptn":null,
 			"rough":0.9
@@ -857,25 +906,28 @@
 			"mparams":[0.7,0.2,1.0,1.0],
 			"mtype":0,
 			"name":{"en":"Torch","ja":"松明"},
+			"preview":"#FF3300",
 			"ptn":["torch0",0.28],
 			"rough":0.9
 		},
 		"#80#":{
-			"metal":0.3,
-			"mparams":[1.0,0.01,1.0,1.0],
-			"mtype":0,
+			"metal":1.0,
+			"mparams":[0.4,0.0,0.9,0.55],
+			"mtype":3,
 			"name":{"en":"Water","ja":"水"},
+			"preview":"#3399FF",
 			"ptn":null,
-			"rough":0.27
+			"rough":0.4
 		},
 		"#81#":{
-			"anime":{"r":[0,0,0,0,0,0,0,0,0,0,1,1,1,2,2,2,3,3,3,4,4,4,5,5,5,6,6,6,7,7,7,7,7,7,7,7,7,7,6,6,6,5,5,5,4,4,4,3,3,3,2,2,2,1,1,1]},
-			"metal":0.3,
-			"mparams":[1.0,0.01,1.0,1.0],
-			"mtype":0,
+			"XXXanime":{"r":[0,0,0,0,0,0,0,0,0,0,1,1,1,2,2,2,3,3,3,4,4,4,5,5,5,6,6,6,7,7,7,7,7,7,7,7,7,7,6,6,6,5,5,5,4,4,4,3,3,3,2,2,2,1,1,1]},
+			"metal":1.0,
+			"mparams":[0.4,0.3,0.9,0.5],
+			"mtype":3,
 			"name":{"en":"Water Top","ja":"水面"},
-			"ptn":["watertop0",1.0],
-			"rough":0.2
+			"preview":"#3399FF",
+			"XXXptn":["watertop0",1.0],
+			"rough":0.4
 		},
 		"#82#":{
 			"anime":{"r":[0,0,0,2,2,2,4,4,4,6,6,6]},
@@ -883,6 +935,7 @@
 			"mparams":[1.0,0.01,1.0,1.0],
 			"mtype":0,
 			"name":{"en":"Water Fall","ja":"滝"},
+			"preview":"#3399FF",
 			"ptn":["waterfall0",0.7],
 			"rough":0.7
 		},
@@ -891,6 +944,7 @@
 			"mparams":[0.7,0.26,1.0,1.0],
 			"mtype":0,
 			"name":{"en":"Laba","ja":"溶岩"},
+			"preview":"#FF3300",
 			"ptn":null,
 			"rough":0.25
 		},
@@ -899,6 +953,7 @@
 			"metal":0.4,
 			"mparams":[0.7,0.23,1.0,1.0],
 			"mtype":0,
+			"preview":"#FF3300",
 			"name":{"en":"Laba Top","ja":"溶岩面1"},
 			"ptn":["magmatop0",0.72],
 			"rough":0.25
@@ -908,24 +963,35 @@
 			"metal":0.4,
 			"mparams":[0.7,0.25,1.0,1.0],
 			"mtype":0,
+			"preview":"#FF3300",
 			"name":{"en":"Laba Fall","ja":"溶岩滝1"},
 			"ptn":["waterfall0",0.7],
 			"rough":0.7
 		},
 		"#86#":{
+			"metal":1.0,
+			"mparams":[0.3,0.12,0.95,0.15],
+			"mtype":3,
+			"name":{"en":"Silent Water Top","ja":"静かな水面"},
+			"preview":"#3399FF",
+			"rough":0.4
+		},
+		"#87#":{
 			"anime":{"r":[0,0,0,0,0,1,1,1,1,1,2,2,2,2,2,3,3,3,3,3,4,4,4,4,4,5,5,5,5,5,6,6,6,6,6,7,7,7,7,7,8,8,8,8,8,9,9,9,9,9,10,10,10,10,10,11,11,11,11,11]},
-			"metal":0.3,
+			"metal":0.7,
 			"mparams":[1.0,0.01,1.0,1.0],
 			"mtype":0,
 			"name":{"en":"Poison Top","ja":"毒水面"},
+			"preview":"#A547C4",
 			"ptn":["magmatop0",0.63],
-			"rough":0.2
+			"rough":0.4
 		},
 		"#127#":{
 			"metal":0.0,
 			"mparams":[1.0,1.0,1.0,1.0],
 			"mtype":1,
 			"name":{"en":"DECAL","ja":"デカール"},
+			"preview":"#FFFFFF",
 			"ptn":null,
 			"rough":1.0
 		}

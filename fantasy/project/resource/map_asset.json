@@ -1,40 +1,43 @@
 {
 	"MA000":{
-		"bw64":"KLUv/WBLBZ0JAPKLIB6QJ0kH/xd9vq0+2kTd9UJ8VHT1CoWwNW23TQiRe6dtWy9Q1s93sUEnBkAgCDBcm/Hz6X0uA8hwMX5Qtd3LvbgMy0TEHKVU6GLMuVqvHrEtesMYg4iZmWMmnojXnw6HVCilJEmSCURk2BeYYQiCIFWMOY7jKGvv7sru6vTTTnzhQkJSoEEaSlNKksq0BmACUzW1ebVYJwy5BQWA6k8NX0FmNLWhLnkIhWmxdKFukKllePEwxXsXD1lzj8mwCGOZgGSMI8ZwzPsQo/cmM+O2B7ujLTxaQgfsMIroZsfikWqS9+YY5HZ484NDwxvE4Hfiw1SbQRLU6x8auWvjAHDpaAYNTfqOBzLLM7pMcUC4Rfj0jjyKwxt9auGpUo5GxThS0RICNjRdXEttjNzOklOLAMw=",
+		"bw64":"KLUv/WDDBVUKALILISSAKUkHMzOJEajHIzAMzMAMrJEDuKugqj3riI/RULNtkym3TAFty5EFM8J9KyQ0+PdEP6ABY9u8+BzBIkvw2497wBVcEGPeEDTf/MFGHJrcwB94goLOGfgKLftwZMv4neNWhf6qk1LplNKy+TeWZSUdsn+ZcnfGHM/R7mjd2o8BFjihCF6g4IxmCwppDLACKiEaN0nM0+sJ35Aet5FZyRcEQO56893EFpce7njBlgaweDXbYS+o6wuTH+R4svX6hqmn3mRDk70lHGkGYGQHCLFWLEamRVe2HFpZlDa7B9i4ZIm6bjQXA8nYnp04D7YR2d8pMB/lyuQhW0JodpD4RO5mr1o29xOYYcNRvFp9bECMTZwWKEBrRxR7eQtj+8igkexV8GvQxjYoOtHIkq+hP7B9MxJvOlqAwp3ivBEUbDD3Gkw2hm0ZAQ==",
 		"cntpos":[0.5,0.0,0.5],
 		"eventuse":false,
 		"group":0,
-		"mapcol":false,
-		"name":{"ja":"広い家"},
+		"name":{"en":"Spacious House","ja":"広い家"},
 		"plcair":false,
-		"plcoffs":[0,0,0]
+		"plcoffs":[0,0,0],
+		"tags":1
 	},
 	"MA001":{
 		"bw64":"KLUv/WBlBQ0KANKMIyOAS9IYSJlCB0XHYAZmb9GPV3yGHJBNgKPiSNKIJJLILaVMAWZm33CWk/MEhR/hD8CPBSIcDpbpOz9eIPqiTiwqfoAfIKApGKg2QxzjyQ828kK0wbbZTi541c8unRtl7g6kzzSzc92dquqpmmfm9O/u0tnNzBzJPPU36u6OzJ1EmSEiUiFS2WU2MmNlZSJVoMEhhKYkTbEwB6ACKhNtB8EymEgdq+58Yc0HXlrL5nQ0qi+5zKvF8pnVufJoZok8x0Qx3VQvv2WHlKkFXDhO4eaFYtfXGJcYkmA+UMKSheFx27zjdlGyI+wDepYraLkAE9dqW9+0C+Lf6WsOD7aH1g2KyPBq4UQI6ZhUe6Jw/Q1PMQqmXeoToTbhzAnTFY5ZlXnuCpHRpjkV/sGWGA2ViSKswic6tzgsfI/zmm3LnQ==",
 		"cntpos":[0.5,0.0,0.5],
 		"eventuse":false,
 		"group":0,
-		"name":{"ja":"レンガの家1"},
+		"name":{"en":"Brick House 1","ja":"レンガの家1"},
 		"plcair":false,
 		"plcoffs":[0,0,0]
 	},
 	"MA002":{
-		"bw64":"KLUv/WDDBVUKALILISSAKUkHMzOJEajHIzAMzMAMrJEDuKugqj3riI/RULNtkym3TAFty5EFM8J9KyQ0+PdEP6ABY9u8+BzBIkvw2497wBVcEGPeEDTf/MFGHJrcwB94goLOGfgKLftwZMv4neNWhf6qk1LplNKy+TeWZSUdsn+ZcnfGHM/R7mjd2o8BFjihCF6g4IxmCwppDLACKiEaN0nM0+sJ35Aet5FZyRcEQO56893EFpce7njBlgaweDXbYS+o6wuTH+R4svX6hqmn3mRDk70lHGkGYGQHCLFWLEamRVe2HFpZlDa7B9i4ZIm6bjQXA8nYnp04D7YR2d8pMB/lyuQhW0JodpD4RO5mr1o29xOYYcNRvFp9bECMTZwWKEBrRxR7eQtj+8igkexV8GvQxjYoOtHIkq+hP7B9MxJvOlqAwp3ivBEUbDD3Gkw2hm0ZAQ==",
+		"bw64":"KLUv/WBLBZ0JAPKLIB6QJ0kH/xd9vq0+2kTd9UJ8VHT1CoWwNW23TQiRe6dtWy9Q1s93sUEnBkAgCDBcm/Hz6X0uA8hwMX5Qtd3LvbgMy0TEHKVU6GLMuVqvHrEtesMYg4iZmWMmnojXnw6HVCilJEmSCURk2BeYYQiCIFWMOY7jKGvv7sru6vTTTnzhQkJSoEEaSlNKksq0BmACUzW1ebVYJwy5BQWA6k8NX0FmNLWhLnkIhWmxdKFukKllePEwxXsXD1lzj8mwCGOZgGSMI8ZwzPsQo/cmM+O2B7ujLTxaQgfsMIroZsfikWqS9+YY5HZ484NDwxvE4Hfiw1SbQRLU6x8auWvjAHDpaAYNTfqOBzLLM7pMcUC4Rfj0jjyKwxt9auGpUo5GxThS0RICNjRdXEttjNzOklOLAMw=",
 		"cntpos":[0.5,0.0,0.5],
 		"eventuse":false,
 		"group":0,
-		"name":{"ja":"レンガの家2"},
+		"mapcol":false,
+		"name":{"en":"Brick House 2","ja":"レンガの家2"},
 		"plcair":false,
-		"plcoffs":[0,0,0]
+		"plcoffs":[0,0,0],
+		"tags":1
 	},
 	"MA003":{
-		"bw64":"KLUv/WCxBMUGAGIIGB+QKen/j7rwyr/daOAf20XurqKEQsNaQdLJEtndJJEpbdsbPCESS2GZ22jADgPP6MOc0bn4BT8gfE73tOIP/Gt0x8WsmPHbrm/+d3dL7lYz5OaZzcwYMXvw9NOOTqvVJDOg0TGUslbaDbCCIpESD8kILGWoavYtHWrVMfnm4htcZfUKu9UcQLrggXZmDonlGb/TOC7Zi8fDkmVlAM9AFlluJrvYH3uKWelRsEpW/nX/MyvTSEpYXAwUmbI3nZkIDgQ6j0ECfPhERUe8vevr6ywbZ2pdGQ==",
+		"bw64":"KLUv/WBnBFUHAFJJGh6gJ+n/Z41+6wP8/w8ih6pCJ0dC4eSucbKp2d0k2Slt25E72mx0INjZgCgIBts3MuD2zthedFP8yisBMzqx7LSszIN43Fna0qvtd4cjov1KKZWWX2dmWspERLSDeHdnx52ZbtrP6OSkETugobXDqGljO6ACq5EZPcaxuuibw8YyE6qw1nkU3tfwsryg8P2vWUwwM/7oeTzCIz/bS4vKVgsbRoMFkNcr9AL5QhIWsv5wuBEUYjdJ6E6I01LAbDBUG3+G+Knnil6701jLvk0RpEUgjMtOe5Fiwv6NLhg+1c3HdZhuDK2KAg==",
 		"cntpos":[0.5,0.0,0.5],
 		"eventuse":false,
 		"group":0,
-		"name":{"ja":"木の家"},
+		"name":{"en":"Wooden House","ja":"木の家"},
 		"plcair":false,
-		"plcoffs":[0,0,0]
+		"plcoffs":[0,0,0],
+		"tags":1
 	},
 	"MA004":{
 		"bw64":"KLUv/WBjBdUJAPIMJiZgS9QY6zdJgeJayZBSB0EQBMHUoQBaCC+aOaZcVqvh2mxJmtwyBaqqzwwQDwWL18bKAC/8zfEytIKegDDyRCJL5BsUUrJQdk70Y2OBDX7nH4IV+oDtXJHNDv/xq57cIK2ZpT/gN1rZpt9tx2mhKGrfXQghfCFc2c78404zryrXYpyO/ujKvefe01yqjDH2YmzlX2YemIkITKCBwWJEkoIYywGAAoNCpQ157CzYymVSatdFPCizq8/kskBOHGHD1tVRm4st2qnk1AVhykCWGjrN4gC3zpO+zojosp1/K2Zn7ujCthPRy69BZvdbS4CLpW13JhvyENRyb58OW3Zd7mFkWnfdpLeDTxMd5ZrrKIPFNEoGlhhyBqbztYuNgbeWQVYU2y4eby3NxVNbGJ0CBLZgit/Edj4B",
@@ -42,70 +45,92 @@
 		"eventuse":false,
 		"group":0,
 		"mapcol":false,
-		"name":{"ja":"横長の家"},
+		"name":{"en":"Long House","ja":"横長の家"},
 		"plcair":false,
-		"plcoffs":[0,0,0]
+		"plcoffs":[0,0,0],
+		"tags":1
 	},
 	"MA005":{
 		"bw64":"KLUv/WAXDNUPAPKPLChgS5MOMGxYAoIUpBSk3Orbtm0DAEaCOAjuVwPQQB3+Z1X4Tywhm8gUiIiOEwBGOMAogFbLBtGFAHS6MWS2hVKR3JsplIl1swTe2HFzxHqZDRE1vfzQ7MCke0MOMPyPf3jm2HS+da6llqJY0rO3+XZ2WkvnHKi1hUyHyPp+zN2In/LnyASp/ddydq/VsjbfH/mJHi9Letsc15rC6YSI57/d/0RfxRJExBVLZn7IzAErGQGAoaCQlE2SQoYxoAKikqHpf3BR0O2YfKxgK+5ftt64WrSymKoAyrG5zM6vLKQG05PO+HD9LgYtP56sh3QLNftXWGm4/0iNj9zwS5sTb+U++gZLkfunmIHMJkSCYwpa0aY5kEIW0vTc5zJb4q0VpgRJP484ILOrmx2PYFcDaM/dhAOeVYfm/SgA4XHh3E4BROOuH5qBy5HhSwaFJAsFidKf76Hf9Wt8ZCexqZJX84tjoagBvBsH2E2FmfH4RCtRxG2XsTgH3JpbqK4cfht1YDikbeDJilwfw+akZShRgtEI2qDnjQ8arLbvhytrbDDtBOOyHfu712JKnFcO8MnmOJL2w0+VVHWbz42fCQdLPMyU68YyoE7dgp3MzRig+ct9JLeoudyxcLkUfIQyspzZDGc4Tc3GPSYI5KEMicVoL4BnxghJbnt1",
 		"cntpos":[0.5,0.0,0.5],
 		"eventuse":false,
 		"group":0,
-		"name":{"ja":"大きな屋敷"},
+		"name":{"en":"Large Mansion","ja":"大きな屋敷"},
 		"plcair":false,
-		"plcoffs":[0,0,0]
+		"plcoffs":[0,0,0],
+		"tags":32
 	},
 	"MA006":{
-		"bw64":"KLUv/WAJCG0IAJLLHiGgJ2kN//OegwDcPxvqjq+6nhfBiWPb4yi/m917E9Lk3il3d4gMR3xQTOOA0TiiinsmIhe4iQQbDAqWKEB04UptrakRxthirYVSSko93t39nr6KWsE4mNbaJElaOyFZzhhjZWSttcqLlFIqIzWCUTDl45xzfkRXA6qKhzygMZZiOCVNNuaAgmIiI9QDS0x5K/m0d2wpyg1HwVSkoU+75FWWyK4vaZkjDjYBURgWOVG8RAJtflxIVG986TseCkjUDxrCP2GvCdw8+lgOJIDNDwuJ+gsvcTwi2PKPQ0HO/D+/xRPeS9dw9sKD6A84nSWcspAAEe5S6U3EkKDBImHl5AjPGYVmnp9zQZEB",
+		"bw64":"KLUv/WA9CMUJAGIOJSOQKWkN/8fvEu1/2LiarbPsetCXfUuU4K2uGcRm996EtE1kCsYYk+ggMEmiiqLBhwSEFwWINijcEVnwgWsiEVM5SAmeOPIq76nYuOJTStdaSp3RWmPqBmNssdZCKaVzjlI/55hLGmPMzdPXqRkHxNFauyxLazMs74wxdjfWWutepJTSjdQLB+O4k3POeRJdDagqEQFDoIEdhHBkwhakWDeAAqohGne34DLJ5kla7JlEkfwGton9daNCFy3Mfvzu3U2JfVYENZqDTmkd5MMUuSBskG1ZdDtEliIBt2yacDmFtT2fV6MfgNzUsEM4E+w0AbpENp4EEhSJzcqmDJdTz+vhPGr0/ulAEDP/Z2/hhTTSLTYb4cGJCDYdkyasD+ICGqn9CPGSabJI2Bwf8zmk+IyT6FwATA==",
 		"cntpos":[0.5,0.0,0.5],
 		"eventuse":false,
 		"group":0,
-		"name":{"ja":"ショップ1"},
+		"name":{"en":"Shop 1","ja":"ショップ1"},
 		"plcair":false,
-		"plcoffs":[0,0,0]
+		"plcoffs":[0,0,0],
+		"tags":4
 	},
 	"MA007":{
 		"bw64":"KLUv/WCtCsUKAMJLICKAp0kHMzAXMMJ0BoFbO40wIiLs4NE2ZJfYt5/8v8T+LXcKd3d2WnpSNuUXAr47nifICb34Q9o44RfEtwIZAX2Avg3uAjTBbyAzfwIfYLAbF8h8qbwxy1y1plY852SqX73mL3XXt1R4M/ubnnNOrqpfZXqIiHbR7n3v40/OAT4aAmKgsFCVFirNAbCCIhGZ4gbmr0t9vL66zsG4pTZ1Ojy+y2qjJ0vC8NsAbXe4w0fpkGt1LD5OD28xilmZOt7HrqHtYEU4H+i0J6qlpRdNc4s4SD1a9qQlByEnw2D3osZXtS3Fg0XlyL4RjYVqY1J6z0uOEKWNNHwSIa++SVRjI8joNh3nm71G7YCsH5fGDdMMOEY67iK0sKQrfk3CnnROJ8/4sK6Osb2a961Jnx4zLF6duWSweBS/64eQ3RSu+LF+wJsXmRoyhLsKxYb+vNVBcVncBKcD",
 		"cntpos":[0.5,0.0,0.5],
 		"eventuse":false,
 		"group":0,
-		"name":{"ja":"アパート1"},
+		"name":{"en":"Apartment 1","ja":"アパート1"},
 		"plcair":false,
-		"plcoffs":[0,0,0]
+		"plcoffs":[0,0,0],
+		"tags":2
 	},
 	"MA008":{
 		"bw64":"KLUv/WDnCl0NAGaRMSdgVZPGMAzDBWcQ9Y6vdYunfjTBz36lYOENZhv7B7Ovo5a0m9xyyxQmACMAJgA3jLHIDWH3Yru7t1pV1VvRzMxHqdpM+/E28yLdC/wCJNjggRkBArf+R8x81d1dNYPMbfzxD7Ysy/IJ7H49Oe2fnPY3S5rmltwdEXiOZgzxNx4zVXfVYmwNiSymVlGU6uCtTNVd9W3VImxRpsKDiCqIiI7ccfohYAfI4enlnEY3nJXTDAAOEL51gdMLaQVGhUJxo9H3RENCA3CgYbl1Q1OQQobdwAIj0qYNNbId7crNKJ4sG8fIS9u4mpP1WbdaSamDWIKtd7645Q22Yqetje1zK+I90fcBx2C4MKuVoIFs+IQtRYyGjBhjKNMsSTvJwlk/hkwBW2FWWY+O+DiVEFS/lCQlkSibcyqesv/mtCMXOakgnWRBF+rWNgFMLjWaQkx2wLFMp6eLGbWKTZ1pHoveraSmzCCaPIfoPTbTl7yAHl0nK7o8b32LArvv4K4zHcGaUEh0APDaJpW9C5heUy+7ljTLHzQK6Qu9gA51U/Il2fpi72fX0ZC7whM=",
 		"cntpos":[0.5,0.0,0.5],
 		"eventuse":false,
 		"group":0,
-		"name":{"ja":"教会1"},
+		"name":{"en":"Church 1","ja":"教会1"},
 		"plcair":false,
-		"plcoffs":[0,0,0]
+		"plcoffs":[0,0,0],
+		"tags":16
 	},
 	"MA009":{
 		"bw64":"KLUv/WDhA6UGAGIHFh6gJ+k/qv99fTVO+YdVwYeHGHOMkMbRtYS0vZskOwVta6DxPqbj/XwcUuB78JsRQsF8C+wbXYPd72KMvvOpHJatfeZaaymlVGIx4pScyd9zG/vYb2TASBE4oOBqapM0B5ACutI2D3nUYBIEB2dttllLyNMVPSzxek0Wu/asUB6dP3EZbtL8C1oT58c4WMulNjDqoVfSK5KtiSxfQmOZ4h41tnThguv0nAJQ2JckRESA3AlGJotLvN0F/d8InEOLtQ1M+NWn9CfLOuX16G5WhFkD",
 		"cntpos":[0.5,0.0,0.5],
 		"eventuse":false,
 		"group":0,
-		"name":{"ja":"アセット0"},
+		"name":{"en":"Watchtower","ja":"見張り小屋"},
 		"plcair":false,
-		"plcoffs":[0,0,0]
+		"plcoffs":[0,0,0],
+		"tags":512
 	},
 	"MA010":{
 		"bw64":"KLUv/WB1BSULALLOJiWgJUkHn2AAIAZRAPCg2KbVFz130oUde8h4/xv59reW7Satyb1TbYsB94dUDmCFuzF+GLk3/AXfxXHfjhsrozPoho8X8nOxQk5GaLFxwo98O7p/18c8PXTDdcOmt23HiycS6NWwDa5XPz3D/B3DpJTu+5SXZUl3BMv9DdvguuH61w3T2PRzzmmeo9RAqkzFGGMITAQ7/+NkgZODYqAhScxoJEkKwxqAgoJCtDqQXVW5fIVpiSsEvoyWvzom0hFXHu1hkCV4V3bm6XXfrHVePMjsrjG/xtRsFS/r1ud4uu/ekh+Y79TKnI04DzM3IPi52VgqHwiBGQdYeIRnPTtislOIxhEM28P58rlxDUacG6u7fO99eWglIYrsSF8bXPDqdByUZIj+SRslLWMbikWatkfhruhALqu0LjPbBgj4okMPYzoGigcEI6vcSquz4ScHhlcnxREYpNTeQrvJ6P+ZLYcC",
 		"cntpos":[0.5,0.0,0.5],
 		"eventuse":false,
 		"group":0,
-		"name":{"ja":"倉庫"},
+		"name":{"en":"Warehouse","ja":"倉庫"},
 		"plcair":false,
-		"plcoffs":[0,0,0]
+		"plcoffs":[0,0,0],
+		"tags":8
+	},
+	"MA011":{
+		"bw64":"KLUv/WC3BXUKALKNJiZwS5IO/LmqqocJD1T1I0EaINR0At9QKtPvSP8ZLTLRrVnSGpFkp2074FBWBzAzFzyBKxicwIw+WKKNI36BJ0DoiyH+Rf3wJ6/c0Ygi8oB8Xl4G2OFHMzwg48nL6oaF3hXjjzvPzHz57723GL4Wjvj6XYuftqm4klL6ddyZ7zxjz1jTNM1qrSHeGkZuDRu+c6d40szfmLFjVRFNoHEthYQCbbOzGWACYmaI6AGlmWGjgaELTesqZDXy17Mn192btaYgd1el1H51iLVwDyh5h/ZRW31+xGOY775tPCgUw8wtyxxW1AtT5EhwCw6vxhZpsVYxGHKT1ta3nwepSZpuaTZd15o9+kKKAGhkdoMSMTR01ODzgyoUDQROE9fWp8u756jZkAei+kdAEWPrMo9udR2YLAYDWbDcbMU4DobMAYmPTz4Ye0Q2wBjB6QE=",
+		"cntpos":[0.5,0.0,0.5],
+		"eventuse":false,
+		"group":0,
+		"name":{"ja":"おしゃれな家"},
+		"plcair":false,
+		"plcoffs":[0,0,0],
+		"tags":1
+	},
+	"MA012":{
+		"bw64":"KLUv/WANFfUIAHKHFRewJW0MAzhVwfeD+SkoB7hCAyqaRG6SUkREtnd3d3dVVVVVTd232W2MQURERLyzOnny8u6IvxSF1cn7pr+U/wHLzLzLhk0IxIqGDRCIFQ1BHU2MHgYBa6iwsCaNAVDDKFFyDBJAsSiEoRgChCJAGIIRghECioBBCB4hYDh2tQMYCoFihWPCQ+NQKAy7eO1CUChdvP1typLgkcmasAsd9XZv5slJ547rUkjOcSgOXYYD2AF0hjAoHKvJU5jglzcTlT+AaAcb71L0oA2LTFnyJdTzTucnq1EDi8Pg4sm8RRAAp2mHgmqKF9ChF2+8vWxhrKtapGC3qUG2/ed8og7GhMRCIXgPjsExYTEIDGufBwJwxO8cn7+nZbTdZwM=",
+		"group":2,
+		"name":{"ja":"formation"}
 	},
 	"MA025":{
 		"bw64":"KLUv/WAfAa0EACJGEhmgpemKMuv9////d9V4jO9v980X37SklWenbUv4yZ2sHu3bAjSDRQCt7+6+IymVvveXwr/slx1sgtj+zEy7DPAcRAXmgMdmYwggIJCCc2n43IJdOaCrAmM2ADgjvg/vrayQBjuLoKEBABwSIkHVwwWNgAJ8yKBNIM5DCODghRZGQAz3hTIlJoYfwawM6M2uLIAh",
 		"cntpos":[0.5,0.0,0.5],
 		"eventuse":false,
 		"group":2,
-		"name":{"ja":"小さな噴水"},
+		"name":{"en":"Small Fountain","ja":"小さな噴水"},
 		"plcair":false,
 		"plcoffs":[0,-1,0]
 	},
@@ -124,7 +149,7 @@
 		"eventuse":false,
 		"group":1,
 		"mapcol":false,
-		"name":{"ja":"石橋"},
+		"name":{"en":"Stone Bridge","ja":"石橋"},
 		"plcair":false,
 		"plcoffs":[0,-1,0]
 	},
@@ -134,7 +159,7 @@
 		"eventuse":false,
 		"group":1,
 		"mapcol":false,
-		"name":{"ja":"木橋"},
+		"name":{"en":"Wooden Bridge","ja":"木橋"},
 		"plcair":false,
 		"plcoffs":[0,-2,0]
 	},
@@ -143,7 +168,7 @@
 		"cntpos":[0.5,0.0,0.5],
 		"eventuse":false,
 		"group":1,
-		"name":{"ja":"出窓1"},
+		"name":{"en":"Bay Window 1","ja":"出窓1"},
 		"plcair":false,
 		"plcoffs":[0,0,0]
 	},
@@ -153,7 +178,7 @@
 		"eventuse":true,
 		"group":1,
 		"mapcol":true,
-		"name":{"ja":"出窓2"},
+		"name":{"en":"Bay Window 2","ja":"出窓2"},
 		"plcair":false,
 		"plcoffs":[0,0,0]
 	},
@@ -161,9 +186,9 @@
 		"bw64":"KLUv/SDrvQIAdAOuDAAGAAUABwAAAAEAQUFBQWNjY2MAAEFjAAPDAMoAAEDKA6MTAAMAAwAGAAAABAAAAAIDAwMDDABHk2FHgJ8y8YpTdgrivFiRF5QLK89TFgEOCWAI",
 		"cntpos":[0.5,0.0,0.5],
 		"eventuse":true,
-		"group":0,
+		"group":3,
 		"mapcol":true,
-		"name":{"ja":"動く足場テスト"},
+		"name":{"en":"Moving Platform Test","ja":"動く足場テスト"},
 		"plcair":false,
 		"plcoffs":[0,0,0]
 	},
@@ -171,8 +196,8 @@
 		"bw64":"KLUv/WC9AeUGACIJGyGQKen/x9DI/8wT2nyk0F1v1029h3+VemBE6iaNbCI3SQFtuyao1YfDeyE5rRYwqxMcLRA/M1yP+TEIQFoRYcqmNQrzXM9M9pjIMpvof8XyvV7kp+fc/aK/ToLRSG3/ZrWIiGil/cvpNRvgCDKgQTlVeUHhfgdggnMkZBuHsZ2SObR9bw5zrxKnCZuqzI3JGOopb9z4DPtnmZHb/Nw1j4W9B7dbyxRljyDNWE8csTaMVMNrkthaxSu8pURUHAvUYOZgabABzY85NWcdm8PQj3YA+lVyG2uFkgc=",
 		"cntpos":[0.5,0.0,0.5],
 		"eventuse":true,
-		"group":2,
-		"name":{"ja":"動く足場2"},
+		"group":3,
+		"name":{"en":"Moving Platform 2","ja":"動く足場2"},
 		"plcair":false,
 		"plcoffs":[0,0,0]
 	},
@@ -181,7 +206,7 @@
 		"cntpos":[0.5,0.0,0.5],
 		"eventuse":false,
 		"group":2,
-		"name":{"ja":"自然の入口"},
+		"name":{"en":"Natural Entrance","ja":"自然の入口"},
 		"plcair":false,
 		"plcoffs":[0,-1,0]
 	},
@@ -190,7 +215,7 @@
 		"cntpos":[0.5,0.0,0.5],
 		"eventuse":false,
 		"group":2,
-		"name":{"ja":"街道1"},
+		"name":{"en":"Highway 1","ja":"街道1"},
 		"plcair":false,
 		"plcoffs":[0,-1,0]
 	},
@@ -199,7 +224,7 @@
 		"cntpos":[0.5,0.0,0.5],
 		"eventuse":false,
 		"group":1,
-		"name":{"ja":"石垣1"},
+		"name":{"en":"Stone Wall 1","ja":"石垣1"},
 		"plcair":false,
 		"plcoffs":[0,0,0]
 	},
@@ -208,7 +233,7 @@
 		"cntpos":[0.5,0.0,0.5],
 		"eventuse":false,
 		"group":1,
-		"name":{"ja":"城壁：角"},
+		"name":{"en":"Castle Wall: Corner","ja":"城壁：角"},
 		"plcair":false,
 		"plcoffs":[0,0,0]
 	},
@@ -217,7 +242,7 @@
 		"cntpos":[0.5,0.0,0.5],
 		"eventuse":false,
 		"group":1,
-		"name":{"ja":"城壁：門"},
+		"name":{"en":"Castle Wall: Gate","ja":"城壁：門"},
 		"plcair":false,
 		"plcoffs":[0,0,0]
 	},
@@ -226,7 +251,7 @@
 		"cntpos":[0.5,0.0,0.5],
 		"eventuse":false,
 		"group":1,
-		"name":{"ja":"城壁：横1"},
+		"name":{"en":"Castle Wall: Side 1","ja":"城壁：横1"},
 		"plcair":false,
 		"plcoffs":[0,0,0]
 	},
@@ -235,7 +260,7 @@
 		"cntpos":[0.5,0.0,0.5],
 		"eventuse":false,
 		"group":1,
-		"name":{"ja":"城壁：横2"},
+		"name":{"en":"Castle Wall: Side 2","ja":"城壁：横2"},
 		"plcair":false,
 		"plcoffs":[0,0,0]
 	},
@@ -244,7 +269,7 @@
 		"cntpos":[0.5,0.0,0.5],
 		"eventuse":false,
 		"group":1,
-		"name":{"ja":"城壁：塔1"},
+		"name":{"en":"Castle Wall: Tower 1","ja":"城壁：塔1"},
 		"plcair":false,
 		"plcoffs":[0,0,0]
 	},
@@ -253,7 +278,7 @@
 		"cntpos":[0.5,0.0,0.5],
 		"eventuse":false,
 		"group":1,
-		"name":{"ja":"城壁：塔2"},
+		"name":{"en":"Castle Wall: Tower 2","ja":"城壁：塔2"},
 		"plcair":false,
 		"plcoffs":[0,0,0]
 	},
@@ -262,7 +287,7 @@
 		"cntpos":[0.5,0.0,0.5],
 		"eventuse":false,
 		"group":1,
-		"name":{"ja":"遺跡1"},
+		"name":{"en":"Ruins 1","ja":"遺跡1"},
 		"plcair":false,
 		"plcoffs":[0,0,0]
 	},
@@ -271,7 +296,7 @@
 		"cntpos":[0.5,0.0,0.5],
 		"eventuse":false,
 		"group":1,
-		"name":{"ja":"遺跡2"},
+		"name":{"en":"Ruins 2","ja":"遺跡2"},
 		"plcair":false,
 		"plcoffs":[0,-1,0]
 	},
@@ -280,7 +305,7 @@
 		"cntpos":[0.5,0.0,0.5],
 		"eventuse":false,
 		"group":1,
-		"name":{"ja":"牢獄の部屋"},
+		"name":{"en":"Prison Room","ja":"牢獄の部屋"},
 		"plcair":true,
 		"plcoffs":[0,-1,0]
 	},
@@ -289,7 +314,7 @@
 		"cntpos":[0.5,0.0,0.5],
 		"eventuse":false,
 		"group":1,
-		"name":{"ja":"牢獄の扉"},
+		"name":{"en":"Prison Door","ja":"牢獄の扉"},
 		"plcair":false,
 		"plcoffs":[0,0,0]
 	},
@@ -343,7 +368,7 @@
 		"cntpos":[0.5,0.0,0.5],
 		"eventuse":false,
 		"group":1,
-		"name":{"ja":"高貴なドア"},
+		"name":{"en":"Noble Door","ja":"高貴なドア"},
 		"plcair":false,
 		"plcoffs":[0,0,0]
 	},

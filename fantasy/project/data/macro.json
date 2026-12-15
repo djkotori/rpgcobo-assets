@@ -314,18 +314,45 @@
 	},
 	"X012":{
 		"cmdblock":[
-			{"cmd":"cmd_facetoface","who":4},
-			{"cmd":"cmd_wait","time":100},
 			{
-				"_var":{"text":"W"},
-				"cmd":"cmd_showui",
-				"key":"message_talk",
-				"name":"",
-				"op":null,
-				"pos":{"bottom":40},
-				"text":"*message_talk*",
-				"uiclose":2,
-				"uipath":"message_talk.ui"
+				"cmd":"cmd_if",
+				"cmdblocks":[
+					[
+						{"cmd":"cmd_facetoface","who":4},
+						{"cmd":"cmd_wait","time":100},
+						{"cmd":"cmd_getmain","op":false,"retvar":"Z","time":1000},
+						{
+							"_var":{"text":"W"},
+							"cmd":"cmd_showui",
+							"key":"message_pop",
+							"op":null,
+							"text":"*message_pop*",
+							"uiclose":1,
+							"uipath":"message_pop.ui",
+							"wait":true,
+							"who":2
+						},
+						{"cmd":"cmd_wait","time":400}
+					],
+					[
+						{"cmd":"cmd_facetoface","who":4},
+						{"cmd":"cmd_wait","time":100},
+						{
+							"_var":{"text":"W"},
+							"cmd":"cmd_showui",
+							"key":"message_talk",
+							"name":"",
+							"op":null,
+							"pos":{"bottom":40},
+							"text":"*message_talk*",
+							"uiclose":2,
+							"uipath":"message_talk.ui"
+						}
+					]
+				],
+				"reqs":[
+					{"key":"varcmp","lvar":"X","op":"==","rvar":true}
+				]
 			}
 		],
 		"desc":"村人のイベントロールに話しかけた時に呼ばれる。",
