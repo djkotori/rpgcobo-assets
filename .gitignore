@@ -37,6 +37,7 @@ voxengine.lib
 /work/blend/**/*.pm
 /work/blend/**/*.mdl
 /work/blend/**/*.mot
+/common/work/ai/**
 
 # me
 /*.ws

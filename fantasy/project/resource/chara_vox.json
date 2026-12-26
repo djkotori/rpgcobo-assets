@@ -707,5 +707,29 @@
 		"tags":8,
 		"vox":"/resource/vox/chara/box_item2.vox"
 	},
+	"CV072":{
+		"animap":[],
+		"colshp":6,
+		"colsize":[0.7,1.1,0.4],
+		"item_L":null,
+		"item_R":null,
+		"mot":"/resource/mot/vehicle/vehicle_ship.mot",
+		"name":{"en":"Ship","ja":"船"},
+		"pal":[44,761886069,46,765569963,47,767477703,51,89477189,52,90595670,191,770634210,203,270874445,204,271861349,205,272782717,228,24873882],
+		"tags":34,
+		"vox":"/resource/vox/chara/vehicle_ship.vox"
+	},
+	"CV073":{
+		"animap":[],
+		"colshp":6,
+		"colsize":[0.7,1.1,0.4],
+		"item_L":null,
+		"item_R":null,
+		"mot":"/resource/mot/leg2_woman/woman_1.mot",
+		"name":{"en":"Airship","ja":"飛行船"},
+		"pal":[44,23688565,47,29280199,51,106254405,52,107372886,62,27827332,69,830706275,71,834193560,72,835969714,171,822097116,173,823021823,181,105440765,191,32436706,203,270874445,204,271861349,205,272782717,228,24873882],
+		"tags":34,
+		"vox":"/resource/vox/chara/vehicle_airship.vox"
+	},
 	"_meta":{"caps":100}
 }

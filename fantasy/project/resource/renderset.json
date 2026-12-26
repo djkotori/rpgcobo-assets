@@ -808,7 +808,7 @@
 			"name":{"en":"Tree grass","ja":"樹草"},
 			"preview":"#6BC03D",
 			"ptn":["block10",0.2],
-			"rough":0.7
+			"rough":0.76
 		},
 		"#42#":{
 			"metal":0.0,
